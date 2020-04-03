@@ -24,7 +24,11 @@ Based on feedback from my previous prototype, I tried to do the following:
 * Any special comments you’d like to make about your experience playing the game?
 
 ### NOTES FROM PLAYTESTING:
-[coming soon]
+* Some stuff caused significant confusion for the players (namely the mode text and flame). The flame was meant to be a decoration/clue that the room on the right of the level was important, but a few people thought you had to interact with it. Admittedly, it is more distracting than we initially planned to it be, probably because it sticks out more than everything else. The mode text was there to indicate the scope of the player’s actions at any given time but it ended up distracting rather than clarifying anything.
+* It seems like most weren’t against the idea of having the space bar the action button, but some weren’t into how limited they were by it. A couple people seemed to feel as though half of their inputs weren’t registered, which is a definite problem.
+* It seems most people were able to figure out what to do using the clues + a bit of trial and error, and that the text and its contents were nice and visible for the most part. It seems like my attempts to implement more effective UI seem to have for the most part succeeded, then.
+* Basically everyone said that the player sprite clashed with the rest of the aesthetic, but that the rest of the aesthetic went together. I didn’t draw it all of course, but I asked because when combining elements from separate spritesheets there is always a chance that some things would look out of place. Not as many people commented on the animations but one person said that the parallax scrolling and sprite changes looked good, and the positive feedback we got on the UI suggests that the animations for the text were good as well.
+* Generally, the feedback was positive, which is a good sign. I wished that I could have seen their reactions in person so I could have determined better how this prototype fared in comparison to the previous one, though.
 
 ### TEAM DISCUSSION:
 [coming soon]
