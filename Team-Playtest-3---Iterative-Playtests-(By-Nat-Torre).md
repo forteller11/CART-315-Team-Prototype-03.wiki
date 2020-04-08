@@ -1,4 +1,4 @@
-# Playtest 3
+# Team Playtest 3
 
 WebGL Build: https://mortebouse.itch.io/chanatsol-prot-3
 
@@ -34,3 +34,34 @@ Based on feedback from my previous prototype, I tried to do the following:
 * We decided that this was another strong contender for the prototype that we would iterate upon. We decided on improving this one over prototype 2 (the other strong contender) in the end because we had a much clearer idea of how we would improve upon it.
 * Given the recommendation that new mechanics should only be added in iterative prototype 1, we decided to focus exclusively on adding gameplay for our first round of iterations, and then only fix the problems relating to art for the second round. Besides, doing art takes longer and some of us were very busy the week we would work on iterative prototype 1.
 * Given that some people didn’t like that we didn’t let them jump while holding the blocks, we discussed whether it would be better to map the jump to a different button. We decided not to do this ultimately because we thought the way we had it already was more unique, since as a lot of games let you jump and throw things at once. Plus, we liked our gimmick of only being able to use one button for actions other than walking, and changing this would mean giving up on that. 
+
+# Iterative Playtest 1:
+
+**WebGL Build:** https://mortebouse.itch.io/team-chanatsol-iterative-prot-1
+
+### DESIGN QUESTIONS + MAIN IDEA:
+“How do we come up with a level that takes advantage of the way our game mechanics were programmed in?”
+
+“Would people feel better about our single-button gimmick if we were to fix its bugginess and apply it in a puzzle-solving context?”
+
+This is an iteration on prototype 3. We mainly focused on creating an actual level with a beginning and end, as well as addressing a few frustrations and confusing aspects of the gameplay.
+
+Based on feedback from the previous prototype, we tried to do the following: 
+* Fix the bug where people couldn’t jump while on top of grabbable objects
+* Give the player more of a challenge and objective, since our previous version was mainly just a tech demo
+* Remove elements that were confusing the player, such as the fire decoration and the mode text
+
+### SURVEY: 
+* What’s your opinion of the level design? Do you feel like things were set up in such a way that you could figure out how to exit the dungeon in a manner that was challenging yet not too frustrating?
+* When it came to opening the door in the dungeon’s ceiling, would you say the clue hidden in the parallax background helped you figure out which object you needed to throw over to the other side of the room?
+* Do you feel like the level’s puzzle took full advantage of the game’s mechanics? Why/Why not?
+* Is the level too long? Too short?
+* What’s your opinion on the size of the level?
+* Do you notice anything that seems like a bug? Did these inhibit your experience? 
+* Any special comments you’d like to make about your experience playing the game?
+
+### NOTES FROM PLAYTESTING: 
+[coming soon]
+
+### TEAM DISCUSSION:
+[coming soon]
