@@ -61,7 +61,21 @@ Based on feedback from the previous prototype, we tried to do the following:
 * Any special comments you’d like to make about your experience playing the game?
 
 ### NOTES FROM PLAYTESTING: 
-[coming soon]
+* There are many, many signs that the level design was unclear. So many that I’m gonna write them as a list:
+  * There was a lack of clear indication in the environment of what you needed to interact with and how, as well as a lack of effective feedback indicating that the player’s actions achieved something. This was such a problem that most people did not figure out how to escape. This means that this aspect needs to be re-evaulated completely.
+  * One person thought that because the player faced right at the start, they needed to break through the wall on the right, and spent a long time trying to do that.
+  * The parallax clue went unnoticed by most, if not all of the playtesters.
+  * Some did not even notice that there was a dungeon door at all, so this really needs to be indicated more clearly
+
+* The grabbing (and hurling, to a certain extent) was hard to achieve for some because of a lack of indication over when they’ve successfully grabbed. People tended to struggle and fall off because they weren’t able to accurately control when they jumped and when they grabbed. There also still seems to be a few people who hate the fact that the grab and jump are mapped to the same button at all, since they had the tendency to fall off while attempting to throw the block.
+* People seemed alright with the size of the level, as there were no major complaints in that department
+* Some seemed to think that the level took advantage of the mechanics, while others seemed lukewarm about it or didn't answer the question asked about it at all.
+* And then there are the bugs, or at least the stuff that came off as bugs to people. I’m also gonna write these as a list:
+  * At the end, a boundary collision issue lets people wander off into the abyss. Related to this, there were a few texture glitches
+  * You get softocked if you or if all of the objects you need fall off the level and the lack of a restart makes this a definite problem for some of the testers. Also, if they all fall off the platforms this happens as well, since the limitations of the controls prevent the items from ever returning to the upper levels.
+  * Some felt that the camera followed the player too slowly, especially when they are performing a jump, and that it was possibly too high.
+  * After a jump is performed you can’t run immediately, according to one person.
+  * One person said the jumping was sticky
 
 ### TEAM DISCUSSION:
 [coming soon]
