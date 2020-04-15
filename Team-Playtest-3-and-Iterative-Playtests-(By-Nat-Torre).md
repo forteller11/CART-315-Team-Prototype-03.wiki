@@ -78,4 +78,5 @@ Based on feedback from the previous prototype, we tried to do the following:
   * One person said the jumping was sticky
 
 ### TEAM DISCUSSION:
-[coming soon]
+* Considering the amount of problems our game has at the moment, we likely wouldn’t be able to complete it without doing a lot more work. Not a bad thing, except that we wouldn’t be just fixing minor bugs, like we were suggested to be doing at this point. We would have probably have to do more than just one more iterative prototype in order to take care of all of the problems in it at the right pace. The next step would absolutely be to focus on fixing the level design problems so that the puzzle is easier to complete, followed by bug fixing and then finally making graphical enhancements to tie the aesthetic together.
+* We considered changing the implementation of the throwing so that the player hurls the object up in the air instead. This would be to try and address the problems that come with preventing the player from jumping and holding at the same time without having to map the jump to a different button. This would, however, not be a minor change to make and therefore we would have to test people’s reactions to it in a similar manner to the way we did in our first version of team prototype 3.
